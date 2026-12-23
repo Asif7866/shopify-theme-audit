@@ -1,0 +1,14 @@
+{
+  "name": "shopify-theme-audit",
+  "version": "0.1.0",
+  "description": "Zero-dependency CLI that scans a Shopify theme for speed, SEO and accessibility problems.",
+  "type": "module",
+  "bin": { "shopify-theme-audit": "bin/cli.js" },
+  "exports": "./src/index.js",
+  "files": ["bin", "src"],
+  "engines": { "node": ">=20" },
+  "scripts": { "test": "node --test" },
+  "keywords": ["shopify", "liquid", "theme", "seo", "performance", "accessibility", "cli"],
+  "author": "Ashif Iqbal (FutureTechiez)",
+  "license": "MIT"
+}
